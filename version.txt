@@ -1,0 +1,3 @@
+version=1.11
+url=https://github.com/pradana93/duscalculator/releases/download/v1.11/duscalculator.exe
+changelog=Fixed UOM bug and added update system
